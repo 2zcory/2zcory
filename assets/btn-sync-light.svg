@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 30" width="192" height="30" role="img" aria-label="L3 Auto Git Sync (TS) ↗">
+  <path d="M 6 1 L 186 1 Q 191 1 191 6 L 191 11 A 4 4 0 0 0 191 19 L 191 24 Q 191 29 186 29 L 6 29 Q 1 29 1 24 L 1 6 Q 1 1 6 1 Z" fill="#FFFDF9" stroke="#181B20" stroke-width="1.3"/>
+  <rect x="5" y="5" width="28" height="20" rx="3" fill="#168052"/>
+  <text x="19" y="18.2" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800">L3</text>
+  <line x1="38" y1="5" x2="38" y2="25" stroke="#D8D0C2" stroke-width="1.2" stroke-dasharray="2 2"/>
+  <text x="46" y="18.4" fill="#15171A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.2" font-weight="700">Auto Git Sync (TS) ↗</text>
+</svg>
