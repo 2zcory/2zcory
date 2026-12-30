@@ -194,8 +194,8 @@ def render_hero(mode: str) -> str:
     <text x="826" y="29" text-anchor="end" fill="{t['header_sub_right']}" font-family="{FONT_MONO}" font-size="10.5" font-weight="800">01</text>
 
     <!-- Route Section -->
-    <text x="24" y="70" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="1.0">ORIGIN // HO CHI MINH</text>
-    <text x="24" y="104" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="34" font-weight="800" letter-spacing="-0.5">SGN</text>
+    <text x="24" y="70" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="1.0">ORIGIN // DA NANG</text>
+    <text x="24" y="104" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="34" font-weight="800" letter-spacing="-0.5">DAD</text>
 
     <circle cx="116" cy="92" r="3.5" fill="none" stroke="{t['l1']}" stroke-width="2"/>
     <line x1="123" y1="92" x2="177" y2="92" stroke="{t['muted']}" stroke-width="1.4" stroke-dasharray="3 3"/>
@@ -236,7 +236,7 @@ def render_hero(mode: str) -> str:
     <text x="726" y="210" text-anchor="middle" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.8">TS · NEXT · AI · MV3</text>
 
     {bars}
-    <text x="626" y="274" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6">SGN → REMOTE</text>
+    <text x="626" y="274" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6">DAD → REMOTE</text>
     <text x="826" y="274" text-anchor="end" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="0.6">SEQ 001</text>
   </g>
 
