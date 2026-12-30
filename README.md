@@ -32,5 +32,20 @@
 </p>
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+    <img src="./assets/sec-activity-light.svg" alt="Platform 02 — Contribution Rhythm and Commit Log" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/2zcory/2zcory/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/2zcory/2zcory/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/2zcory/2zcory/output/github-contribution-grid-snake.svg" alt="2zcory GitHub contribution grid snake animation" width="100%">
+  </picture>
+</p>
+
+<p align="center">
   <sub><strong>Core Stack:</strong> TypeScript · Next.js · React · Node.js · Python &nbsp;|&nbsp; <strong>Open-Source Utilities:</strong> <a href="https://github.com/2zcory/backlog-api">backlog-api</a> · <a href="https://github.com/2zcory/lib-datez">lib-datez</a> · <a href="https://github.com/2zcory/skills">skills</a> &nbsp;|&nbsp; <strong>Working Mode:</strong> Async-First (UTC+7 · EN / VI)</sub>
 </p>

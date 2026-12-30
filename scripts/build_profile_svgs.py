@@ -267,12 +267,12 @@ def render_pill(mode: str, code: str, label: str, accent_key: str, ink_key: str,
 """
 
 
-def render_section_header(mode: str, badge: str, title: str, right_tag: str) -> str:
+def render_section_header(mode: str, badge: str, title: str, right_tag: str, accent_key: str = "l1", ink_key: str = "l1_ink") -> str:
     t = THEMES[mode]
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 38" width="846" height="38" role="img" aria-label="{esc(title)}">
   <rect x="1" y="1" width="844" height="36" rx="5" fill="{t['card_header']}" stroke="{t['border']}" stroke-width="1.3"/>
-  <rect x="10" y="9" width="26" height="20" rx="3" fill="{t['l1']}"/>
-  <text x="23" y="22.5" text-anchor="middle" fill="{t['l1_ink']}" font-family="{FONT_MONO}" font-size="9.5" font-weight="800">{esc(badge)}</text>
+  <rect x="10" y="9" width="26" height="20" rx="3" fill="{t[accent_key]}"/>
+  <text x="23" y="22.5" text-anchor="middle" fill="{t[ink_key]}" font-family="{FONT_MONO}" font-size="9.5" font-weight="800">{esc(badge)}</text>
   <text x="46" y="23" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="13" font-weight="800" letter-spacing="0.4">{esc(title)}</text>
   <rect x="664" y="9" width="170" height="20" rx="3" fill="{t['card']}" stroke="{t['divider']}" stroke-width="1"/>
   <text x="749" y="22" text-anchor="middle" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.6">{esc(right_tag)}</text>
@@ -397,9 +397,25 @@ def main() -> None:
                 "P1",
                 "PLATFORM 01 · FEATURED SYSTEMS & LIVE PROOF",
                 "ST-01 → ST-04 · 04 LINES",
+                "l1",
+                "l1_ink",
             ),
         )
         generated.append(sec_name)
+
+        act_name = f"sec-activity-{mode}.svg"
+        write_and_validate(
+            act_name,
+            render_section_header(
+                mode,
+                "P2",
+                "PLATFORM 02 · CONTRIBUTION RHYTHM & COMMIT LOG",
+                "52 WEEKS · DAILY SYNC",
+                "l3",
+                "l3_ink",
+            ),
+        )
+        generated.append(act_name)
 
         cards = [
             (
