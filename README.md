@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#featured-systems">
+  <a href="https://coryhq.pages.dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
       <img src="./assets/hero-light.svg" alt="2zcory (Tri Nguyen) — Full-Stack Engineer Remote Async Boarding Pass" width="100%">
@@ -8,13 +8,11 @@
 </p>
 
 <p align="center">
-  <a href="#featured-systems"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg"><img src="./assets/btn-demo-light.svg" alt="L1 Live Demo (Next.js)" height="30"></picture></a>
+  <a href="https://coryhq.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-demo-dark.svg"><img src="./assets/btn-demo-light.svg" alt="L1 CoryHQ Live (Web)" height="30"></picture></a>
   <a href="https://github.com/2zcory/crx-tab-groups"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-groupify-dark.svg"><img src="./assets/btn-groupify-light.svg" alt="L2 Groupify Chrome MV3" height="30"></picture></a>
   <a href="https://github.com/2zcory/auto-git-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-sync-dark.svg"><img src="./assets/btn-sync-light.svg" alt="L3 Auto Git Sync" height="30"></picture></a>
-  <a href="https://github.com/2zcory/dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-dotfiles-dark.svg"><img src="./assets/btn-dotfiles-light.svg" alt="L4 Dotfiles and Neovim" height="30"></picture></a>
+  <a href="mailto:khanhtri009@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-dotfiles-dark.svg"><img src="./assets/btn-dotfiles-light.svg" alt="L4 Email Tri Nguyen" height="30"></picture></a>
 </p>
-
-<a name="featured-systems"></a>
 
 <p align="center">
   <picture>
@@ -24,11 +22,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/2zcory?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-dark.svg"><img src="./assets/card-01-light.svg" alt="ST-01 async-brief-webhook — AI Meeting and Webhook Triage Workbench" width="49%"></picture></a>&nbsp;<a href="https://github.com/2zcory/crx-tab-groups"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-dark.svg"><img src="./assets/card-02-light.svg" alt="ST-02 crx-tab-groups — Groupify Auto Tab Organizer Chrome MV3" width="49%"></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/2zcory/auto-git-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-dark.svg"><img src="./assets/card-03-light.svg" alt="ST-03 auto-git-sync and dotfiles — Developer Productivity Tools" width="49%"></picture></a>&nbsp;<a href="https://github.com/2zcory?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-04-dark.svg"><img src="./assets/card-04-light.svg" alt="ST-04 Async Delivery Protocol — Remote Async UTC+7" width="49%"></picture></a>
+  <a href="https://coryhq.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-dark.svg"><img src="./assets/card-01-light.svg" alt="ST-01 CoryHQ — Bilingual Engineering Fieldbook on Cloudflare Pages" width="400"></picture></a>
+  <a href="https://github.com/2zcory/crx-tab-groups"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-dark.svg"><img src="./assets/card-02-light.svg" alt="ST-02 crx-tab-groups — Groupify Auto Tab Organizer Chrome MV3" width="400"></picture></a>
+  <a href="https://github.com/2zcory/auto-git-sync"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-dark.svg"><img src="./assets/card-03-light.svg" alt="ST-03 auto-git-sync and dotfiles — Developer Productivity Tools" width="400"></picture></a>
+  <a href="https://coryhq.pages.dev/#work"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-04-dark.svg"><img src="./assets/card-04-light.svg" alt="ST-04 Async Delivery and Contact — Remote Async UTC+7" width="400"></picture></a>
 </p>
 
 <p align="center">
@@ -47,5 +44,5 @@
 </p>
 
 <p align="center">
-  <sub><strong>Core Stack:</strong> TypeScript · Next.js · React · Node.js · Python &nbsp;|&nbsp; <strong>Open-Source Utilities:</strong> <a href="https://github.com/2zcory/backlog-api">backlog-api</a> · <a href="https://github.com/2zcory/lib-datez">lib-datez</a> · <a href="https://github.com/2zcory/skills">skills</a> &nbsp;|&nbsp; <strong>Working Mode:</strong> Async-First (UTC+7 · EN / VI)</sub>
+  <sub><strong>Core Stack:</strong> TypeScript · React · Next.js · Node.js · Python &nbsp;|&nbsp; <strong>Open-Source:</strong> <a href="https://github.com/2zcory/dotfiles">dotfiles</a> · <a href="https://github.com/2zcory/backlog-api">backlog-api</a> · <a href="https://github.com/2zcory/lib-datez">lib-datez</a> · <a href="https://github.com/2zcory/skills">skills</a> &nbsp;|&nbsp; <strong>Contact:</strong> <a href="https://coryhq.pages.dev">coryhq.pages.dev</a> · <a href="mailto:khanhtri009@gmail.com">khanhtri009@gmail.com</a></sub>
 </p>

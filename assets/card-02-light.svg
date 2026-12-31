@@ -33,7 +33,7 @@
     <!-- Footer Validation Stub -->
     <line x1="12" y1="148.5" x2="405" y2="148.5" stroke="#D8D0C2" stroke-width="1.3" stroke-dasharray="4 3"/>
     <circle cx="22" cy="172" r="3" fill="#1B56B5"/>
-    <text x="31" y="175" fill="#15171A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">VERIFIED · CDP SUITE</text>
+    <text x="31" y="175" fill="#15171A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">PUBLIC · CDP VERIFIED</text>
 
     <rect x="286.00" y="162.00" width="2.30" height="16.00" fill="#15171A" shape-rendering="crispEdges"/>
   <rect x="292.89" y="162.00" width="6.89" height="16.00" fill="#15171A" shape-rendering="crispEdges"/>
@@ -43,7 +43,7 @@
   <rect x="325.04" y="162.00" width="2.30" height="16.00" fill="#15171A" shape-rendering="crispEdges"/>
   <rect x="331.93" y="162.00" width="2.30" height="16.00" fill="#15171A" shape-rendering="crispEdges"/>
   <rect x="341.11" y="162.00" width="4.59" height="16.00" fill="#15171A" shape-rendering="crispEdges"/>
-    <text x="401" y="175" text-anchor="end" fill="#15171A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">BOARD ↗</text>
+    <text x="401" y="175" text-anchor="end" fill="#15171A" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">REPO ↗</text>
   </g>
 
   <path d="M 7.5 1.5 L 409.5 1.5 Q 415.5 1.5 415.5 7.5 L 415.5 142.5 A 6 6 0 0 0 415.5 154.5 L 415.5 188.5 Q 415.5 194.5 409.5 194.5 L 7.5 194.5 Q 1.5 194.5 1.5 188.5 L 1.5 154.5 A 6 6 0 0 0 1.5 142.5 L 1.5 7.5 Q 1.5 1.5 7.5 1.5 Z" fill="none" stroke="#181B20" stroke-width="1.4"/>

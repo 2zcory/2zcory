@@ -139,10 +139,10 @@ def render_hero(mode: str) -> str:
         )
 
     sub_cards = [
-        ("GATE // FOCUS", "AI+TS", "Next.js &amp; Webhooks", t["l1"]),
+        ("GATE // FOCUS", "AI+TS", "React, Next.js &amp; AI", t["l1"]),
         ("SEAT // MODE", "ASYNC", "RFCs, PRs &amp; Tests", t["l2"]),
         ("ZONE // SYNC", "UTC+7", "APAC &amp; EU Overlap", t["l3"]),
-        ("CLASS // BUILD", "FULL", "UI, API, MV3 &amp; CI", t["l4"]),
+        ("HUB // SITE", "CORYHQ", "coryhq.pages.dev", t["l4"]),
     ]
     cards_svg: List[str] = []
     for idx, (lbl, val, sub, acc) in enumerate(sub_cards):
@@ -158,7 +158,6 @@ def render_hero(mode: str) -> str:
   </g>"""
         )
 
-    # Outer ticket path with semicircular punch notches at x=608 (top & bottom)
     ticket_path = (
         "M 11.5 1.5 L 597 1.5 A 11 11 0 0 0 619 1.5 L 834.5 1.5 "
         "Q 844.5 1.5 844.5 11.5 L 844.5 288.5 Q 844.5 298.5 834.5 298.5 "
@@ -211,7 +210,7 @@ def render_hero(mode: str) -> str:
     <rect x="444" y="64" width="142" height="22" rx="11" fill="{t['status_bg']}" stroke="{t['status_border']}" stroke-width="1.2"/>
     <circle cx="457" cy="75" r="3.2" fill="{t['status_dot']}"/>
     <text x="520" y="78.5" text-anchor="middle" fill="{t['status_text']}" font-family="{FONT_MONO}" font-size="9.2" font-weight="800" letter-spacing="0.7">READY FOR ASYNC</text>
-    <text x="586" y="103" text-anchor="end" fill="{t['body']}" font-family="{FONT_MONO}" font-size="9.8" font-weight="600">github.com/2zcory</text>
+    <text x="586" y="103" text-anchor="end" fill="{t['body']}" font-family="{FONT_MONO}" font-size="9.8" font-weight="600">coryhq.pages.dev</text>
 
     <!-- Passenger Name & Tagline -->
     <text x="24" y="138" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="8.5" font-weight="700" letter-spacing="1.0">ENGINEER // GITHUB HANDLE</text>
@@ -269,13 +268,13 @@ def render_pill(mode: str, code: str, label: str, accent_key: str, ink_key: str,
 
 def render_section_header(mode: str, badge: str, title: str, right_tag: str, accent_key: str = "l1", ink_key: str = "l1_ink") -> str:
     t = THEMES[mode]
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 38" width="846" height="38" role="img" aria-label="{esc(title)}">
-  <rect x="1" y="1" width="844" height="36" rx="5" fill="{t['card_header']}" stroke="{t['border']}" stroke-width="1.3"/>
-  <rect x="10" y="9" width="26" height="20" rx="3" fill="{t[accent_key]}"/>
-  <text x="23" y="22.5" text-anchor="middle" fill="{t[ink_key]}" font-family="{FONT_MONO}" font-size="9.5" font-weight="800">{esc(badge)}</text>
-  <text x="46" y="23" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="13" font-weight="800" letter-spacing="0.4">{esc(title)}</text>
-  <rect x="664" y="9" width="170" height="20" rx="3" fill="{t['card']}" stroke="{t['divider']}" stroke-width="1"/>
-  <text x="749" y="22" text-anchor="middle" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="9" font-weight="700" letter-spacing="0.6">{esc(right_tag)}</text>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 44" width="846" height="44" role="img" aria-label="{esc(title)}">
+  <rect x="1" y="1" width="844" height="42" rx="5" fill="{t['card_header']}" stroke="{t['border']}" stroke-width="1.4"/>
+  <rect x="10" y="10" width="30" height="24" rx="3" fill="{t[accent_key]}"/>
+  <text x="25" y="25.5" text-anchor="middle" fill="{t[ink_key]}" font-family="{FONT_MONO}" font-size="10.5" font-weight="800">{esc(badge)}</text>
+  <text x="50" y="26.5" fill="{t['ink']}" font-family="{FONT_SANS}" font-size="14.5" font-weight="800" letter-spacing="0.4">{esc(title)}</text>
+  <rect x="652" y="10" width="182" height="24" rx="3" fill="{t['card']}" stroke="{t['divider']}" stroke-width="1"/>
+  <text x="743" y="25.5" text-anchor="middle" fill="{t['muted']}" font-family="{FONT_MONO}" font-size="9.8" font-weight="700" letter-spacing="0.6">{esc(right_tag)}</text>
 </svg>
 """
 
@@ -379,10 +378,10 @@ def main() -> None:
         generated.append(hero_name)
 
         pills: List[Tuple[str, str, str, str, str, int]] = [
-            ("btn-demo", "L1", "Live Demo (Next.js) ↗", "l1", "l1_ink", 204),
+            ("btn-demo", "L1", "CoryHQ Live (Web) ↗", "l1", "l1_ink", 196),
             ("btn-groupify", "L2", "Groupify (Chrome MV3) ↗", "l2", "l2_ink", 214),
             ("btn-sync", "L3", "Auto Git Sync (TS) ↗", "l3", "l3_ink", 192),
-            ("btn-dotfiles", "L4", "Dotfiles & Neovim ↗", "l4", "l4_ink", 184),
+            ("btn-dotfiles", "L4", "Email · Tri Nguyen ↗", "l4", "l4_ink", 194),
         ]
         for base, code, lbl, ak, ik, w in pills:
             fn = f"{base}-{mode}.svg"
@@ -423,13 +422,13 @@ def main() -> None:
                 "ST-01",
                 "l1",
                 "l1_ink",
-                "AI + WEBHOOKS · NEXT.JS",
-                "async-brief-webhook",
-                "Turn raw meeting notes & events into Zod schemas",
-                "and HMAC-SHA256 signed webhooks in under 10s.",
-                ["Next.js", "TypeScript", "Zod", "HMAC"],
-                "NEXT FLIGHT · 2027-01-03",
-                "SPEC ↗",
+                "LIVE PORTFOLIO · CLOUDFLARE",
+                "CoryHQ (coryhq.pages.dev)",
+                "Bilingual React 19 + TypeScript fieldbook",
+                "with <=180 KB bundle, strict CSP & inquiry desk.",
+                ["React 19", "TypeScript", "Vite", "Strict CSP"],
+                "LIVE · CORYHQ.PAGES.DEV",
+                "VISIT ↗",
                 "2113211231211231",
             ),
             (
@@ -442,8 +441,8 @@ def main() -> None:
                 "Priority URL auto-grouping, live tab inspector,",
                 "and immutable sync snapshots with CDP tests.",
                 ["React 18", "TypeScript", "Vite", "MV3"],
-                "VERIFIED · CDP SUITE",
-                "BOARD ↗",
+                "PUBLIC · CDP VERIFIED",
+                "REPO ↗",
                 "1231122131121321",
             ),
             (
@@ -457,7 +456,7 @@ def main() -> None:
                 "Neovim/Lua workstation built for daily speed.",
                 ["TypeScript", "Lua", "Git", "Obsidian"],
                 "PRODUCTION · DAILY USE",
-                "BOARD ↗",
+                "REPO ↗",
                 "2121311213211231",
             ),
             (
@@ -466,12 +465,12 @@ def main() -> None:
                 "l4",
                 "l4_ink",
                 "REMOTE ASYNC · UTC+7",
-                "Async Delivery Protocol",
+                "Async Delivery & Contact",
                 "Spec-first PRs, automated test gates & 4h+ sync",
-                "overlap across APAC, EU & US engineering teams.",
+                "overlap across APAC/EU teams via CoryHQ.",
                 ["RFC-First", "E2E Tests", "EN / VI"],
                 "AVAILABLE · REMOTE",
-                "REPOS ↗",
+                "INQUIRE ↗",
                 "1132121123122113",
             ),
         ]

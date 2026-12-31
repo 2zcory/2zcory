@@ -43,7 +43,7 @@
     <rect x="444" y="64" width="142" height="22" rx="11" fill="#102820" stroke="#34D399" stroke-width="1.2"/>
     <circle cx="457" cy="75" r="3.2" fill="#34D399"/>
     <text x="520" y="78.5" text-anchor="middle" fill="#34D399" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.2" font-weight="800" letter-spacing="0.7">READY FOR ASYNC</text>
-    <text x="586" y="103" text-anchor="end" fill="#B9B5AC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600">github.com/2zcory</text>
+    <text x="586" y="103" text-anchor="end" fill="#B9B5AC" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.8" font-weight="600">coryhq.pages.dev</text>
 
     <!-- Passenger Name & Tagline -->
     <text x="24" y="138" fill="#9CA3AF" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="1.0">ENGINEER // GITHUB HANDLE</text>
@@ -58,7 +58,7 @@
     <rect x="24" y="206" width="133" height="3" rx="1.5" fill="#a8ff53"/>
     <text x="34" y="226" fill="#9CA3AF" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.9">GATE // FOCUS</text>
     <text x="34" y="251" fill="#F4F1EA" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">AI+TS</text>
-    <text x="34" y="268" fill="#B9B5AC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Next.js &amp; Webhooks</text>
+    <text x="34" y="268" fill="#B9B5AC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">React, Next.js &amp; AI</text>
   </g><g>
     <rect x="167" y="206" width="133" height="72" rx="4" fill="#181B21" stroke="#262A33" stroke-width="1"/>
     <rect x="167" y="206" width="133" height="3" rx="1.5" fill="#60A5FA"/>
@@ -74,9 +74,9 @@
   </g><g>
     <rect x="453" y="206" width="133" height="72" rx="4" fill="#181B21" stroke="#262A33" stroke-width="1"/>
     <rect x="453" y="206" width="133" height="3" rx="1.5" fill="#FB7185"/>
-    <text x="463" y="226" fill="#9CA3AF" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.9">CLASS // BUILD</text>
-    <text x="463" y="251" fill="#F4F1EA" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">FULL</text>
-    <text x="463" y="268" fill="#B9B5AC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">UI, API, MV3 &amp; CI</text>
+    <text x="463" y="226" fill="#9CA3AF" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="8.5" font-weight="700" letter-spacing="0.9">HUB // SITE</text>
+    <text x="463" y="251" fill="#F4F1EA" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="20" font-weight="800">CORYHQ</text>
+    <text x="463" y="268" fill="#B9B5AC" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">coryhq.pages.dev</text>
   </g>
 
   <!-- Right Stub -->

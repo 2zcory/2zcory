@@ -43,7 +43,7 @@
   <rect x="325.04" y="162.00" width="4.59" height="16.00" fill="#F4F1EA" shape-rendering="crispEdges"/>
   <rect x="331.93" y="162.00" width="2.30" height="16.00" fill="#F4F1EA" shape-rendering="crispEdges"/>
   <rect x="338.81" y="162.00" width="6.89" height="16.00" fill="#F4F1EA" shape-rendering="crispEdges"/>
-    <text x="401" y="175" text-anchor="end" fill="#F4F1EA" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">BOARD ↗</text>
+    <text x="401" y="175" text-anchor="end" fill="#F4F1EA" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="800" letter-spacing="0.5">REPO ↗</text>
   </g>
 
   <path d="M 7.5 1.5 L 409.5 1.5 Q 415.5 1.5 415.5 7.5 L 415.5 142.5 A 6 6 0 0 0 415.5 154.5 L 415.5 188.5 Q 415.5 194.5 409.5 194.5 L 7.5 194.5 Q 1.5 194.5 1.5 188.5 L 1.5 154.5 A 6 6 0 0 0 1.5 142.5 L 1.5 7.5 Q 1.5 1.5 7.5 1.5 Z" fill="none" stroke="#363B46" stroke-width="1.4"/>
